@@ -6,7 +6,7 @@ DMings helps teams reply faster, qualify leads, and keep a consistent brand voic
 
 ## Live Website
 
-Visit: https://webapp-ioslqzbr.vercel.app/
+Visit: https://dmings.com
 
 ## What DMings Does
 
@@ -24,7 +24,7 @@ This repository is a public presentation page only.
 
 ## Contact
 
-- Website: https://webapp-ioslqzbr.vercel.app/
+- Website: https://dmings.com
 - Email: contact@dmings.com
 
 ---
